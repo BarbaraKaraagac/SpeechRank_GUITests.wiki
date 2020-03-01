@@ -1,3 +1,13 @@
+# Before
+
+Get the project:
+
+`https://github.com/NetworkedCoders/speech-rank` 
+
+run as per the insturuction in it's readme.
+
+If you want to run the tests multiple times, please restart the gradle process (press ctrl + c in the respective terminal window and run the gradlew command again).
+
 # Getting things run
 
 After cloning the repository from github, IntelliJ might act up a little. Might happen, that JDK and Maven dependencies will not be added automatically. To solve it go to:
